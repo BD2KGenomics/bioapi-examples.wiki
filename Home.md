@@ -1,6 +1,6 @@
 Welcome to the bioapi-examples wiki!
  
-`|  Service    |Request Type|    Method          |
+|  Service    |Request Type|    Method          |
 |-------------|-------:|:-----------------------:|
 |<a href="https://github.com/BD2KGenomics/bioapi-examples/blob/master/python_notebooks/1kg_bio_metadata_service.ipynb"><b>1kg_bio_metadata</b></a>|`GET` |`/individuals/{individual_id}`|
 |<a href="https://github.com/BD2KGenomics/bioapi-examples/blob/master/python_notebooks/1kg_bio_metadata_service.ipynb"><b>1kg_bio_metadata</b></a> |`GET` |`/biosamples/{id}`|

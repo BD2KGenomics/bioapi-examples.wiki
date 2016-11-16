@@ -38,3 +38,5 @@ Welcome to the bioapi-examples wiki!
 |<a href="https://github.com/BD2KGenomics/bioapi-examples/blob/master/python_notebooks/g2p-example-notebook.ipynb"><b>1kg_genotype_phenotype</b></a> |`POST`|`/phenotypeassociationsets/search`|
 |<a href="https://github.com/BD2KGenomics/bioapi-examples/blob/master/python_notebooks/g2p-example-notebook.ipynb"><b>1kg_genotype_phenotype</b></a> |`POST`|`/phenotypes/search`|
 |<a href="https://github.com/BD2KGenomics/bioapi-examples/blob/master/python_notebooks/g2p-example-notebook.ipynb"><b>1kg_genotype_phenotype</b></a> |`POST`|`/genotypephenotype/search`|
+
+For those of you who like to program in **R** you might find this [library](https://cran.r-project.org/web/packages/Rga4gh/index.html) fron [Aridhia](http://www.aridhia.com/blog/ga4gh-federated-analysis-proof-of-concept/) helpful to get started
